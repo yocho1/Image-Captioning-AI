@@ -18,4 +18,3 @@ An AI-powered image captioning web app using BLIP model from Hugging Face and Gr
 - Hugging Face Transformers (BLIP model)
 - Gradio (UI)
 - PyTorch
-EO
